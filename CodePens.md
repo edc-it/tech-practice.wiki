@@ -10,6 +10,10 @@ Here are some sample codepens that I have found interesting. All CodePens just u
 
 [Input Demo](https://codepen.io/nevkatz/pen/pLoWQo), nevkatz
 
+### Intro-Level CSS Animation
+
+[Rhythmic Pulse](https://codepen.io/nevkatz/pen/xWzgOq), nevkatz
+
 ### CSS
 
 [Minesweeper](https://codepen.io/bali_balo/pen/BLJONk), bali_balo
