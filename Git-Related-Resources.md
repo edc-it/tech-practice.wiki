@@ -12,6 +12,10 @@
 
 [Git Crash Course Video](https://www.youtube.com/watch?v=SWYqp7iY_Tc)
 
+### Tools 
+
+[SmartGit] (https://www.syntevo.com/smartgit/)
+
 ### Sample Repos
 
 [Drupalgap](https://github.com/signalpoint/DrupalGap)
