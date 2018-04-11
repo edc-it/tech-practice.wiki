@@ -7,5 +7,5 @@ Here is today's agenda:
 4. Intro to Git
 5. Poll
 
-For Git resources related to the 4/11 tech meetup, please visit [Git-related resources](https://github.com/edc-it/tech-practice/wiki/Git-Related-Resources).
+For Git resources related to the 4/11 tech meetup, please visit [Git resources](https://github.com/edc-it/tech-practice/wiki/Git-Related-Resources).
 
