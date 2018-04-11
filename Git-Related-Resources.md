@@ -14,7 +14,7 @@
 
 ### Tools 
 
-[SmartGit] (https://www.syntevo.com/smartgit/)
+[SmartGit](https://www.syntevo.com/smartgit/)
 
 ### Sample Repos
 
