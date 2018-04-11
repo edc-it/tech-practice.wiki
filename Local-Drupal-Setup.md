@@ -9,7 +9,7 @@
 ### MAMP
 [How to Install Drupal on your Mac in Five Steps](https://www.robcottingham.ca/2006/08/how-to-install-drupal-on-your-mac-in-five-steps/)
 
-[How to Create a Local Server Environment](https://www.drupal.org/docs/develop/local-server-setup/mac-os-development-environment/howto-create-a-local-environment)
+[HowTo: Create a local environment using MAMP](https://www.drupal.org/docs/develop/local-server-setup/mac-os-development-environment/howto-create-a-local-environment)
 
 ### Resources
 
