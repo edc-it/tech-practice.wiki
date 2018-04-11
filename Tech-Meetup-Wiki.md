@@ -2,7 +2,7 @@ Welcome to the Tech Meetup wiki!
 
 Here is today's agenda: 
 1. Quick introductions 
-2. Tech aspects of SteppingStone
+2. App & Drupal site demo
 3. Intro to Git
 4. Poll
 
