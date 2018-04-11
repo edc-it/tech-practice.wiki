@@ -1,6 +1,6 @@
-### Websites
+### General
 
-[General](https://www.drupal.org/docs/develop/local-server-setup)
+[Local Server Setup](https://www.drupal.org/docs/develop/local-server-setup)
 
 ### Acquia Dev Desktop
 
