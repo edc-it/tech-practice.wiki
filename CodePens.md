@@ -6,11 +6,19 @@ Here are some sample codepens that I have found interesting. All CodePens just u
 
 [Dropdown](https://codepen.io/elmahdim/pen/hlmri)
 
-### Less Practical but Interesting Examples
+### CSS
+
+[](https://codepen.io/bali_balo/full/yJOmgv)
+### CSS & SVG
 
 [Animated Blender](https://codepen.io/lilianqian/pen/gGjpJY)
 
 [Isometric Vintage Computer](https://codepen.io/Antreas/pen/zWypJr)
+
+
+### CSS & JS
+
+[Bali Ball](https://codepen.io/bali_balo/full/yJOmgv)
 
 [Randomly Generating 3D Maze](https://codepen.io/ge1doot/pen/qoaryR)
 
