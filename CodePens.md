@@ -8,7 +8,7 @@ Here are some sample codepens that I have found interesting. All CodePens just u
 
 ### Intro-Level Javascript 
 
-[Input Demo](https://codepen.io/nevkatz/pen/pLoWQo)
+[Input Demo](https://codepen.io/nevkatz/pen/pLoWQo), nevkatz
 
 ### CSS
 
