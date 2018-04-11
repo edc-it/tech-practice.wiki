@@ -2,7 +2,7 @@ Here are some sample codepens that I have found interesting. All CodePens just u
 
 ### Practical Examples
 
-[Concept Map](https://codepen.io/1bruddah/pen/bWqvgq?q=concept%20map&order=popularity&depth=everything&show_forks=false)
+[Concept Map](https://codepen.io/1bruddah/pen/bWqvgq?q=concept%20map&order=popularity&depth=everything&show_forks=false), 1bruddah
 
 [Dropdown](https://codepen.io/elmahdim/pen/hlmri), elmahdim
 
