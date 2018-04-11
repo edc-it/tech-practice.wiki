@@ -4,7 +4,7 @@ Here are some sample codepens that I have found interesting. All CodePens just u
 
 [Concept Map](https://codepen.io/1bruddah/pen/bWqvgq?q=concept%20map&order=popularity&depth=everything&show_forks=false)
 
-[Dropdown] (https://codepen.io/elmahdim/pen/hlmri)
+[Dropdown](https://codepen.io/elmahdim/pen/hlmri)
 
 ### Less Practical but Interesting Examples
 
