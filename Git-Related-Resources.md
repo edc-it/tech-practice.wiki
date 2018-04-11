@@ -18,4 +18,4 @@
 
 [jQuery Mapael](https://github.com/neveldo/jQuery-Mapael)
 
-[HTML5 Pac-Man](git@github.com:daleharvey/pacman.git)
+[HTML5 Pac-Man](https://github.com/daleharvey/pacman.git)
