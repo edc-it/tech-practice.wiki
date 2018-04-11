@@ -4,23 +4,23 @@ Here are some sample codepens that I have found interesting. All CodePens just u
 
 [Concept Map](https://codepen.io/1bruddah/pen/bWqvgq?q=concept%20map&order=popularity&depth=everything&show_forks=false)
 
-[Dropdown](https://codepen.io/elmahdim/pen/hlmri)
+[Dropdown](https://codepen.io/elmahdim/pen/hlmri), elmahdim
 
 ### CSS
 
-[](https://codepen.io/bali_balo/full/yJOmgv)
+[Minesweeper](https://codepen.io/bali_balo/pen/BLJONk), bali_balo
+
 ### CSS & SVG
 
-[Animated Blender](https://codepen.io/lilianqian/pen/gGjpJY)
+[Animated Blender](https://codepen.io/lilianqian/pen/gGjpJY), lilianquian
 
-[Isometric Vintage Computer](https://codepen.io/Antreas/pen/zWypJr)
-
+[Isometric Vintage Computer](https://codepen.io/Antreas/pen/zWypJr), Antreas
 
 ### CSS & JS
 
-[Bali Ball](https://codepen.io/bali_balo/full/yJOmgv)
+[Autorotation](https://codepen.io/bali_balo/full/yJOmgv), bali_balo
 
-[Randomly Generating 3D Maze](https://codepen.io/ge1doot/pen/qoaryR)
+[Randomly Generating 3D Maze](https://codepen.io/ge1doot/pen/qoaryR), ge1d00t
 
-[Magnifying Glass with Image Zoom](https://codepen.io/AGvin/pen/mqKsC)
+[Magnifying Glass with Image Zoom](https://codepen.io/AGvin/pen/mqKsC), AGvin
 
