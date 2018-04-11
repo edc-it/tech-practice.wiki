@@ -10,11 +10,11 @@ Here are some sample codepens that I have found interesting. All CodePens just u
 
 [Minesweeper](https://codepen.io/bali_balo/pen/BLJONk), bali_balo
 
+[Isometric Vintage Computer](https://codepen.io/Antreas/pen/zWypJr), Antreas
+
 ### CSS & SVG
 
 [Animated Blender](https://codepen.io/lilianqian/pen/gGjpJY), lilianquian
-
-[Isometric Vintage Computer](https://codepen.io/Antreas/pen/zWypJr), Antreas
 
 ### CSS & JS
 
