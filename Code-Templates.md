@@ -1,0 +1,1 @@
+[A basic HTML5 Template for any project](https://www.sitepoint.com/a-basic-html5-template/), SitePoint
