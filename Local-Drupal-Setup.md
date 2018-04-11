@@ -6,9 +6,12 @@
 
 [Intro to Acquia Dev Desktop](https://www.acquia.com/products-services/dev-desktop)
 
+
 ### AMPPS
 
 [Intro to AMPPS](https://www.hongkiat.com/blog/ampps-server/)
+
+[Video: Setting up Drupal with AMPPS on Windows](https://www.youtube.com/watch?v=BwRUjdP9nug)
 
 ### WAMP (Windows) 
 
@@ -19,6 +22,4 @@
 
 [HowTo: Create a local environment using MAMP](https://www.drupal.org/docs/develop/local-server-setup/mac-os-development-environment/howto-create-a-local-environment)
 
-### Resources
 
-[Setting up Drupal with AMPPS on Windows](https://www.youtube.com/watch?v=BwRUjdP9nug)
