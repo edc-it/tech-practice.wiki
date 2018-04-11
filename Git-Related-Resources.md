@@ -14,6 +14,8 @@
 
 ### Sample Repos
 
-[HTML5 Pac-Man](git@github.com:daleharvey/pacman.git)
+[Drupalgap](https://github.com/signalpoint/DrupalGap)
 
 [jQuery Mapael](https://github.com/neveldo/jQuery-Mapael)
+
+[HTML5 Pac-Man](git@github.com:daleharvey/pacman.git)
