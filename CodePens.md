@@ -6,6 +6,10 @@ Here are some sample codepens that I have found interesting. All CodePens just u
 
 [Dropdown](https://codepen.io/elmahdim/pen/hlmri), elmahdim
 
+### Intro-Level Javascript 
+
+[Input Demo](https://codepen.io/nevkatz/pen/pLoWQo)
+
 ### CSS
 
 [Minesweeper](https://codepen.io/bali_balo/pen/BLJONk), bali_balo
