@@ -5,7 +5,7 @@ Here is today's agenda:
 2. Wiki walkthrough
 3. App & Drupal site demo
 4. Intro to Git
-5. [Poll](https://pollev.com/annecurione657)
+5. [NEW Poll](https://www.surveymonkey.com/r/6PLRHBJ)
 
 For Git resources related to the 4/11 tech meetup, please visit [Git resources](https://github.com/edc-it/tech-practice/wiki/Git-Resources).
 
