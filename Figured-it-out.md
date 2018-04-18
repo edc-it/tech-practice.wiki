@@ -1,4 +1,4 @@
-This is a place where people can share how they have solved challenging technology problems. If you have been wrestling with an issue and feel compelled to share your solution, feel free to post here. 
+This is a place where people can share how they have solved challenging technology problems. If you have been wrestling with an issue and feel compelled to share your solution, feel free to post here. Go ahead and post at the top so the posts go from most to least recent.
 
 ### Database Import Problem
 ##### April 18,2014
