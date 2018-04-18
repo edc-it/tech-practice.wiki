@@ -2,8 +2,8 @@ After figuring out a tough technology issue, I normally feel compelled to write 
 
 This is a place where people can share how they have solved challenging technology problems. If you have been wrestling with an issue and feel compelled to share your solution, feel free to post here. 
 
-##Database Import Problem
-##April 18,2014
+## Database Import Problem
+## April 18,2014
 
 Here a tricky error I encountered while trying to import a database.
 
