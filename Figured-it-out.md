@@ -22,7 +22,7 @@ AMPPS local setup with Drupal 7
 `#1071 - Specified key was too long; max key length is 767 bytes`
 
 #### The cause: 
-The site was using the utf8mb4 character set. Upon encountering VARCHAR(255), the process stopped because the default limit for a key was 767 bytes. Typically the system is used to utf8, which are 3-byte character sets. However, this particular site was using utf8mb4, which are 4-byte character sets. In a utf8 situation, a 255 VARCHAR would indeed be 256*3 - 1 bytes, or 767 bytes. However, with utf8mb4, the VARCHAR needs a 256*4 - 1 byte limit, or 1023. It was my conclusion that the utf8mb4 VARCHAR exceeded the conventional limit and caused the error. 
+The site was using the utf8mb4 character set. Upon encountering VARCHAR(255), the process stopped because the default limit for a key was 767 bytes. Typically the system is used to utf8, which are 3-byte character sets. However, this particular site was using utf8mb4, which are 4-byte character sets. In a utf8 situation, a 255 VARCHAR would indeed be 255*3 bytes, or 765 bytes. However, with utf8mb4, the VARCHAR needs a 255*4 byte limit, or 1020. It was my conclusion that the utf8mb4 VARCHAR exceeded the conventional 767-byte limit and caused the error. 
 
 #### The solution: 
 While the cause of this became obvious, the solution was somewhat cryptic and only came after a lot of searching. As it turned out, I ended up going into "Variables" in phpmyadmin and changing innodb file format to from Antelope to Barracuda. I also set innodb large prefix to ON. This seems to have increased the default key limit to a number above 767 bytes.
