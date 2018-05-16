@@ -1,6 +1,6 @@
 Welcome to the Tech Meetup wiki!
 
-For the PPT related to our 5/16 tech meetup, click the link below.
+For the slides Nancy presented during our 5/16 tech meetup, click the link below.
 
 [Introduction to Drupal Module Development](https://github.com/edc-it/tech-practice/blob/master/files/ppts/meetup2/introduction_to_drupal_modules.pptx?raw=true)
 
