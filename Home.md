@@ -1,4 +1,6 @@
-Welcome to the Tech Meetup wiki! Be on the lookout for our June meetup on Drupal local setup.  
+Welcome to the Tech Meetup wiki! 
+
+Be on the lookout for an invite to our July meetup on Drupal local setup.  
 
 Below are a list of slides from prior meetups, as well as a recording of Clare's talk on WordPress. 
 
