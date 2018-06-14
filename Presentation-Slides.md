@@ -13,4 +13,4 @@
 ### Meetup 3
 #### June 13, 2018
 
-[Introduction to WordPress](https://github.com/edc-it/tech-practice/blob/master/files/ppts/meetup3/Wordpress-20180613.pptx)
+[Introduction to WordPress](https://github.com/edc-it/tech-practice/blob/master/files/ppts/meetup3/Wordpress-20180613.pptx?raw=true)
